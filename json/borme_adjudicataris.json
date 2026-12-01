@@ -1,6 +1,6 @@
 {
   "font": "BORME public BquantFinance/licitaciones-espana v2026.02",
-  "actualitzat": "2026-11-01T11:00:06.642577+00:00",
+  "actualitzat": "2026-12-01T22:10:58.759565+00:00",
   "total_adjudicataris": 102,
   "amb_dades": 33,
   "pendents": 69,
@@ -71,6 +71,16 @@
         },
         {
           "nom": "",
+          "carrec": "Auditor",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apoderado",
+          "data": ""
+        },
+        {
+          "nom": "",
           "carrec": "Con.Delegado",
           "data": ""
         },
@@ -102,16 +112,6 @@
         {
           "nom": "",
           "carrec": "Secretario",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Pres.Honorif",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Auditor",
           "data": ""
         }
       ],
@@ -149,102 +149,102 @@
       "carrecs": [
         {
           "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "SECRETARIO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "SECRETARIO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "AUDIT.CUENT.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
           "carrec": "AUDIT.CUENT.",
           "data": ""
         },
         {
           "nom": "",
           "carrec": "AMPLIAR A",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "SECRETARIO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "SECRETARIO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "AUDIT.CUENT.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
           "data": ""
         }
       ],
@@ -308,21 +308,6 @@
         },
         {
           "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "AUDIT.CUENT.",
-          "data": ""
-        },
-        {
-          "nom": "",
           "carrec": "APODERAD.SOL",
           "data": ""
         },
@@ -359,6 +344,21 @@
         {
           "nom": "",
           "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
           "data": ""
         }
       ],
@@ -399,31 +399,6 @@
       "estat": "amb_dades",
       "flags": [],
       "carrecs": [
-        {
-          "nom": "",
-          "carrec": "AUDIT.CUENT.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
         {
           "nom": "",
           "carrec": "ADM.UNICO",
@@ -486,17 +461,42 @@
         },
         {
           "nom": "",
-          "carrec": "CONSEJERO",
+          "carrec": "AUDIT.CUENT.",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "PRESIDENTE",
+          "carrec": "APODERADO",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "CONSEJERO",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
           "data": ""
         }
       ],
@@ -651,52 +651,12 @@
         },
         {
           "nom": "",
-          "carrec": "Apo.Sol.",
+          "carrec": "Apoderado",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "Apo.Sol.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apo.Sol.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apo.Sol.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apo.Sol.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apo.Sol.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apo.Sol.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apo.Sol.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apo.Sol.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apo.Sol.",
+          "carrec": "Apo.Man.Soli",
           "data": ""
         },
         {
@@ -707,6 +667,46 @@
         {
           "nom": "",
           "carrec": "Apoderado",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apoderado",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apoderado",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apoderado",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apoderado",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apoderado",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apoderado",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apo.Sol.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "Apo.Sol.",
           "data": ""
         }
       ],
@@ -725,6 +725,36 @@
       "carrecs": [
         {
           "nom": "",
+          "carrec": "AUDIT.CUENT.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "PRESIDENTE",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "DTOR.GENERAL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "DTOR.GENERAL",
+          "data": ""
+        },
+        {
+          "nom": "",
           "carrec": "CONSEJERO",
           "data": ""
         },
@@ -740,87 +770,57 @@
         },
         {
           "nom": "",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "AUDIT.CUENT.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
           "carrec": "SECR.NO CONS",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "AUDIT.CUENT.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "AUDIT.CUENT.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "AUDIT.CUENT.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
+          "carrec": "SECR.NO CONS",
           "data": ""
         }
       ],
@@ -1030,8 +1030,8 @@
           "data": ""
         }
       ],
-      "capital_social": null,
-      "data_constitucio": null,
+      "capital_social": "3000.0",
+      "data_constitucio": "5.06.14.",
       "font": "BORME local"
     },
     {
@@ -1193,22 +1193,52 @@
       "carrecs": [
         {
           "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "AUDIT.CUENT.",
           "data": ""
         },
         {
           "nom": "",
           "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERADO",
           "data": ""
         },
         {
@@ -1259,36 +1289,6 @@
         {
           "nom": "",
           "carrec": "Presidente",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apoderado",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Auditor",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apoderado",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Apoderado",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "Auditor",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
           "data": ""
         }
       ],
@@ -1421,42 +1421,42 @@
       "carrecs": [
         {
           "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
           "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
           "data": ""
         }
       ],
@@ -1489,7 +1489,7 @@
           "data": ""
         }
       ],
-      "capital_social": "16000.0",
+      "capital_social": null,
       "data_constitucio": null,
       "font": "BORME local"
     },
@@ -1557,102 +1557,102 @@
       "carrecs": [
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APODERAD.SOL",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APODERAD.SOL",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APODERAD.SOL",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APOD.SOL/MAN",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APOD.SOL/MAN",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APOD.SOL/MAN",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APOD.SOL/MAN",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APOD.SOL/MAN",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APOD.SOL/MAN",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APOD.SOL/MAN",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "APOD.SOL/MAN",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "APODERAD.SOL",
           "data": ""
         },
         {
           "nom": "",
           "carrec": "DTOR.GENERAL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERADO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "AUDIT.CUENT.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APODERAD.SOL",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APOD.SOL/MAN",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "APOD.SOL/MAN",
           "data": ""
         }
       ],
@@ -1671,7 +1671,12 @@
       "carrecs": [
         {
           "nom": "",
-          "carrec": "PRESIDENTE",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "MBRO.COM.EJE",
           "data": ""
         },
         {
@@ -1763,11 +1768,6 @@
           "nom": "",
           "carrec": "REPR.143 RRM",
           "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
         }
       ],
       "capital_social": null,
@@ -1810,22 +1810,22 @@
         },
         {
           "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
           "carrec": "SOCIO UNICO",
           "data": ""
         },
         {
           "nom": "",
           "carrec": "ADM.UNICO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
           "data": ""
         }
       ],
@@ -1893,7 +1893,7 @@
       "carrecs": [
         {
           "nom": "",
-          "carrec": "AUDIT.CUENT.",
+          "carrec": "APODERADO",
           "data": ""
         },
         {
@@ -1908,12 +1908,7 @@
         },
         {
           "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
+          "carrec": "AUDIT.CUENT.",
           "data": ""
         },
         {
@@ -1928,12 +1923,12 @@
         },
         {
           "nom": "",
-          "carrec": "APODERADO",
+          "carrec": "ADM.SOLIDAR.",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "AUDIT.CUENT.",
+          "carrec": "ADM.SOLIDAR.",
           "data": ""
         },
         {
@@ -1964,6 +1959,11 @@
         {
           "nom": "",
           "carrec": "REPR.143 RRM",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "AUDIT.CUENT.",
           "data": ""
         }
       ],
@@ -2156,42 +2156,42 @@
         },
         {
           "nom": "",
+          "carrec": "CONSEJERO",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "REPR.143 RRM",
+          "data": ""
+        },
+        {
+          "nom": "",
           "carrec": "AUDIT.CUENT.",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "CONSEJERO",
+          "carrec": "AUDIT.CUENT.",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "PRESIDENTE",
+          "carrec": "SECR.NO CONS",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "CONSEJERO",
+          "carrec": "AUDIT.CUENT.",
           "data": ""
         },
         {
           "nom": "",
-          "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.UNICO",
+          "carrec": "AUDT.CTS.CON",
           "data": ""
         },
         {
           "nom": "",
           "carrec": "CONSEJERO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "PRESIDENTE",
           "data": ""
         }
       ],
@@ -2210,17 +2210,17 @@
       "carrecs": [
         {
           "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
+          "carrec": "ADM.SOLIDAR.",
+          "data": ""
+        },
+        {
+          "nom": "",
           "carrec": "ADM.UNICO",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
-          "data": ""
-        },
-        {
-          "nom": "",
-          "carrec": "ADM.SOLIDAR.",
           "data": ""
         }
       ],
