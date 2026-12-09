@@ -8,6 +8,7 @@ Requisits: pip install pandas requests
 """
 
 import json, subprocess, threading, time, queue, os, sys
+from privacy_export import redact_dataframe
 import pandas as pd
 
 INPUT_CSV  = "data.csv"
@@ -155,7 +156,7 @@ def main():
     print(f"  {len(df)} files, {df['proveidor'].nunique()} proveidors unics")
 
     backup = INPUT_CSV.replace(".csv","_backup.csv")
-    df.to_csv(backup, index=False)
+    redact_dataframe(df).to_csv(backup, index=False)
     print(f"  Backup guardat: {backup}")
 
     cache = load_cache()
@@ -193,7 +194,7 @@ def main():
     df["menjo_num_cont"]  = df["proveidor"].map(lambda n: cache.get(n,{}).get("menjo_num_cont"))
     df["menjo_slug"]      = df["proveidor"].map(lambda n: cache.get(n,{}).get("menjo_slug"))
 
-    df.to_csv(OUTPUT_CSV, index=False)
+    redact_dataframe(df).to_csv(OUTPUT_CSV, index=False)
     print(f"Guardat: {OUTPUT_CSV}")
 
     amb_dades = df[df["menjo_score"].notna()]["proveidor"].nunique()

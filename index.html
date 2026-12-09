@@ -2040,12 +2040,20 @@ const PAGE_SIZE  = 25;
 // ─────────────────────────────────────────────────────────────────────────────
 // CÀRREGA CSV
 // ─────────────────────────────────────────────────────────────────────────────
+function ocultaDniNie(value) {
+  return String(value ?? '').replace(/(?<![A-Z0-9])(?:ES[\s-]*)?((?:[0-9]{8}|[XYZ][0-9]{7})[\s.-]?[A-Z])(?![A-Z0-9])/gi, (original, id) => {
+    const compact = id.toUpperCase().replace(/[\s.-]/g, '');
+    const number = compact.slice(0, -1).replace(/^[XYZ]/, x => String('XYZ'.indexOf(x)));
+    return 'TRWAGMYFPDXBNJZSQVHLCKE'[Number(number) % 23] === compact.at(-1) ? '[ocult]' : original;
+  });
+}
+
 async function loadData() {
   try {
     const resp = await fetch('data.csv', { cache: 'no-store' });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const text = await resp.text();
-    ALL_DATA = parseCSV(text);
+    ALL_DATA = parseCSV(ocultaDniNie(text));
     ALL_CONTRACTES = await loadContractesData();
     BORME_ADJUDICATARIS = await loadBormeData();
     init();
@@ -2437,7 +2445,7 @@ function renderTable() {
             <span class="td-prov-name" title="${esc(r.proveidor)}">${esc(r.proveidor)}</span>
             ${menjoDot(r)}
           </span>
-          ${r.nif_tercer ? `<span class="td-prov-nif">${esc(r.nif_tercer)}</span>` : ''}
+          ${r.nif_tercer && r.nif_tercer !== '[ocult]' ? `<span class="td-prov-nif">${esc(r.nif_tercer)}</span>` : ''}
         </td>
         <td class="td-import">${fmtEur(r.import)}</td>
         <td class="td-any">${r.any}</td>
@@ -2761,7 +2769,7 @@ function renderSubTable() {
     <tr>
       <td class="td-prov">
         <span class="td-prov-name" title="${esc(r.proveidor)}">${esc(r.proveidor)}</span>
-        ${r.nif_tercer ? `<span class="td-prov-nif">${esc(r.nif_tercer)}</span>` : ''}
+        ${r.nif_tercer && r.nif_tercer !== '[ocult]' ? `<span class="td-prov-nif">${esc(r.nif_tercer)}</span>` : ''}
       </td>
       <td class="td-import">${fmtEur(r.import)}</td>
       <td class="td-any">${r.any || '—'}</td>
@@ -3825,7 +3833,7 @@ function onSearch() {
   const q = document.getElementById('search-input').value.trim();
   if (q.length >= 3) {
     _searchTimer = setTimeout(() => {
-      gcEvent('/e/cerca/' + searchMode + '/' + q.toLowerCase(), 'Cerca: ' + q);
+      gcEvent('/e/cerca/' + searchMode, 'Cerca');
     }, 2000);
   }
 }

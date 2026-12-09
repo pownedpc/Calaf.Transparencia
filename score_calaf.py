@@ -8,6 +8,7 @@ Requisits: pip install pandas
 """
 
 import pandas as pd
+from privacy_export import redact_dataframe
 import os, sys, re
 
 INPUT_CSV  = "data.csv"
@@ -132,7 +133,7 @@ def main():
     df['calaf_pct_pressupost'] = df['proveidor'].map(lambda p: scores.get(p,{}).get('calaf_pct_pressupost', 0))
     df['calaf_anys']           = df['proveidor'].map(lambda p: scores.get(p,{}).get('calaf_anys', 0))
 
-    df.to_csv(OUTPUT_CSV, index=False)
+    redact_dataframe(df).to_csv(OUTPUT_CSV, index=False)
     print(f"Guardat: {OUTPUT_CSV}")
 
     top = (df.groupby('proveidor')
