@@ -29,7 +29,6 @@ Autor: Chester (Calaf Transparència)
 """
 
 import argparse
-from privacy_export import redact_dataframe
 import hashlib
 import json
 import os
@@ -442,7 +441,7 @@ def consolidar_csv(excels_dir):
     if dfs:
         combined = pd.concat(dfs, ignore_index=True)
         output_path = Path(__file__).parent / "data_nou.csv"
-        redact_dataframe(combined).to_csv(output_path, index=False, encoding="utf-8-sig")
+        combined.to_csv(output_path, index=False, encoding="utf-8-sig")
         print(f"\n✅ CSV generat: {output_path} ({len(combined)} files de {len(excels)} Excels)")
     else:
         print("   ❌ Cap Excel s'ha pogut processar")

@@ -714,14 +714,6 @@ function inferCategoria(descripcio) {
 // ─────────────────────────────────────────────────────────────────────────────
 // GENERACIÓ CSV
 // ─────────────────────────────────────────────────────────────────────────────
-function ocultaDniNie(value) {
-  return String(value ?? '').replace(/(?<![A-Z0-9])(?:ES[\s-]*)?((?:[0-9]{8}|[XYZ][0-9]{7})[\s.-]?[A-Z])(?![A-Z0-9])/gi, (original, id) => {
-    const compact = id.toUpperCase().replace(/[\s.-]/g, '');
-    const number = compact.slice(0, -1).replace(/^[XYZ]/, x => String('XYZ'.indexOf(x)));
-    return 'TRWAGMYFPDXBNJZSQVHLCKE'[Number(number) % 23] === compact.at(-1) ? '[ocult]' : original;
-  });
-}
-
 function generateCSV(rows) {
   const cols = ['data','any','trimestre','num_document','import','situacio','codi_operacio','nif_tercer','proveidor','descripcio','categoria','font'];
   const escape = v => {
@@ -733,7 +725,7 @@ function generateCSV(rows) {
   };
   const lines = [cols.join(',')];
   for (const row of rows) {
-    lines.push(cols.map(c => escape(ocultaDniNie(row[c]))).join(','));
+    lines.push(cols.map(c => escape(row[c] ?? '')).join(','));
   }
   return lines.join('\n');
 }
